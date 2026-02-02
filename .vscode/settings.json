@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "exercise4.sln"
+    "dotnet.defaultSolution": "CS146Exercise5.sln"
 }
